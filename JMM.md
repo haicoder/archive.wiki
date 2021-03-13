@@ -11,8 +11,10 @@
 a. 代码序 === 内存序（代码a在代码b前，则a产生的内存效果在b产生内存效果前）
 b. 每一个load操作必定是读取到同一个内存地址的上一个最近的store操作内容
 
-3. X86 TSO
-
+3. TSO
+a. 因为缓存有MESI协议保证一致性，所以缓存可以和主存合并抽象成共享存储
+b. 指令重排序只允许 **读提前**，store load可能会被重排序
+c. 内存操作：存在writer buffer（FIFO，写操作遵循FIFO），不存在InvalidatedQueue，写为异步，可能导致可见性问题，读可以store forwading
 
 ## 计算机基础
 

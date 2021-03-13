@@ -1,4 +1,19 @@
 # 基础
+
+## 理论基础
+
+## 数据一致性模型
+由强->弱
+> [多处理器编程中的一致性问题](https://zhuanlan.zhihu.com/p/48157076)
+1. 线性一致性 Linearizability
+2. 顺序一致性 Sequential Consistency
+
+a. 代码序 === 内存序（代码a在代码b前，则a产生的内存效果在b产生内存效果前）
+b. 每一个load操作必定是读取到同一个内存地址的上一个最近的store操作内容
+
+3. X86 TSO
+
+
 ## 计算机基础
 
 ### 从CPU说起

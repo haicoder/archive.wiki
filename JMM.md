@@ -17,6 +17,7 @@ a. 因为缓存有MESI协议保证一致性，所以缓存可以和主存合并�
 b. 指令重排序只允许 **读提前**，store load可能会被重排序
 c. 内存操作：存在writer buffer（FIFO，写操作遵循FIFO），不存在InvalidatedQueue，写为异步，可能导致可见性问题，读可以store forwading
 d. 对比Sequential Consistency，只存在StoreLoad重排序，且读不一定是最新的
+e. 提供 lock ins 和 mfence，可以禁止重排序，以及flush write buffer
 
 ## 计算机基础
 

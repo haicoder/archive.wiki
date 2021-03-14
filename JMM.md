@@ -15,9 +15,9 @@ cpu在执行指令的过程中，为了提高执行速度，会遵循一定的�
 cache，MESI，store-buffer, invalidate-queue, memoryfence
 1. [Why Memory Barriers？中文翻译](http://www.wowotech.net/kernel_synchronization/Why-Memory-Barriers.html)
 
-## 1.2 理论基础
+## 1.2 Memory Model 一致性模型
 
-### 1.2.1 Memory Model 一致性模型
+### 1.2.1 
 
 > [多处理器编程中的一致性问题](https://zhuanlan.zhihu.com/p/48157076)
 >
@@ -35,4 +35,8 @@ cache，MESI，store-buffer, invalidate-queue, memoryfence
 * d. 对比Sequential Consistency，只存在StoreLoad重排序，且读不一定是最新的
 * e. 提供 lock ins 和 mfence，可以禁止重排序，以及flush write buffer
 
+## 1.3 特性
+三大基本特征：Atomicity, Ordering and Visibility
+两大层面: Compiler and Hardware
+### 1.3.1
 

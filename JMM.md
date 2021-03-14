@@ -10,15 +10,15 @@
 1. 线性一致性 Linearizability
 
 2. 顺序一致性 Sequential Consistency
-a. 代码序 === 内存序（代码a在代码b前，则a产生的内存效果在b产生内存效果前）
-b. 每一个load操作必定是读取到同一个内存地址的上一个最近的store操作内容
+* a. 代码序 === 内存序（代码a在代码b前，则a产生的内存效果在b产生内存效果前）
+* b. 每一个load操作必定是读取到同一个内存地址的上一个最近的store操作内容
 
 3. TSO
-a. 因为缓存有MESI协议保证一致性，所以缓存可以和主存合并抽象成共享存储
-b. 指令重排序只允许 **读提前**，store load可能会被重排序
-c. 内存操作：存在writer buffer（FIFO，写操作遵循FIFO），不存在InvalidatedQueue，写为异步，可能导致可见性问题，读可以store forwading
-d. 对比Sequential Consistency，只存在StoreLoad重排序，且读不一定是最新的
-e. 提供 lock ins 和 mfence，可以禁止重排序，以及flush write buffer
+* a. 因为缓存有MESI协议保证一致性，所以缓存可以和主存合并抽象成共享存储
+* b. 指令重排序只允许 **读提前**，store load可能会被重排序
+* c. 内存操作：存在writer buffer（FIFO，写操作遵循FIFO），不存在InvalidatedQueue，写为异步，可能导致可见性问题，读可以store forwading
+* d. 对比Sequential Consistency，只存在StoreLoad重排序，且读不一定是最新的
+* e. 提供 lock ins 和 mfence，可以禁止重排序，以及flush write buffer
 
 ## 计算机基础
 

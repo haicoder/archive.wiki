@@ -18,7 +18,7 @@ cache，MESI，store-buffer, invalidate-queue, memoryfence
 ## 1.2 理论基础
 
 ### 1.2.1 Memory Model 一致性模型
-由强->弱
+
 > [多处理器编程中的一致性问题](https://zhuanlan.zhihu.com/p/48157076)
 >
 > [x86-TSO : 适用于x86体系架构并发编程的内存模型](https://www.cnblogs.com/lqlqlq/p/13693876.html)
